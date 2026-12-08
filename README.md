@@ -3,14 +3,13 @@
 ## 📌 Project Overview
 This project analyzes sales data using Microsoft Excel. It uses Pivot Tables, Pivot Charts, and dashboard visuals to summarize business performance.
 
-## 🖥️ Dashboard Preview
+## Dashboard Preview
 
-![Sales Analysis Dashboard Preview](dashboard_preview.png)
+![Sales Dashboard](Dashboard-preview.jpg)
 
-## 📂 Project Files
+## Excel Project File
 
-- [Open / Download Excel Sales Analysis Dashboard](Sales_Analysis_Dashboard.xlsx)
-- [View Dashboard Preview Image](dashboard_preview.png)
+[Click Here to Open Excel Dashboard](Sales_Analysis_Dashboard.xlsx)
 
 ## 📈 Dashboard Analysis
 - Product-wise Sales
@@ -41,4 +40,4 @@ This project analyzes sales data using Microsoft Excel. It uses Pivot Tables, Pi
 To analyze sales performance and present business information through clear visual reports and an Excel dashboard.
 
 ## 👨‍💻 Author
-**R. Naveenkumar**
+**R. Vignesh**
